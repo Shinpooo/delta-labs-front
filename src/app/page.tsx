@@ -26,6 +26,7 @@ function formatBrusselsTime() {
 
 export default function Home() {
   const [time, setTime] = useState(() => formatBrusselsTime());
+  const calendlyUrl = "https://calendly.com/selimelmekki/intro-call";
 
   const introDelay = useMemo(() => 0.2, []);
 
@@ -86,11 +87,7 @@ export default function Home() {
         <div className="header-col">
           <p className="brand anim-in">Delta Labs</p>
         </div>
-        <div className="header-col center">
-          <a href="#contact" className="header-chip anim-in">
-            Change Reality
-          </a>
-        </div>
+        <div className="header-col center" />
         <div className="header-col right">
           <p className="time-label anim-in">
             Local Time
@@ -102,28 +99,31 @@ export default function Home() {
 
       <main className="hero">
         <p className="anim-in hero-kicker uppercase">
-          Applied Intelligence • Product Systems • AI Operations
+          Boutique Consulting for Quantitative Engineering and AI Systems
         </p>
 
         <h1 className="anim-in hero-title uppercase">
-          Delta Labs
+          The Future
           <br />
-          Reality by
+          of Tech
           <br />
-          Design
+          Is Here
         </h1>
 
         <p className="anim-in hero-sub">
-          We craft high-clarity AI products and automation systems for ambitious
-          teams. Strategic architecture, decisive execution, and sharp design.
+          We partner with teams to architect and deliver reliable systems for
+          finance, automation, and decision intelligence, from research pipelines
+          to production operations.
         </p>
 
-        <div className="anim-in hero-actions uppercase" id="contact">
-          <a className="button-solid" href="mailto:hello@deltalabs.ai">
-            Start a Conversation
-          </a>
-          <a className="button-outline" href="mailto:hello@deltalabs.ai">
-            hello@deltalabs.ai
+        <div className="anim-in hero-actions uppercase">
+          <a
+            className="button-solid"
+            href={calendlyUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Work With Delta Labs
           </a>
         </div>
       </main>
@@ -137,8 +137,8 @@ export default function Home() {
             </a>
           </li>
           <li>
-            <a href="https://www.instagram.com" target="_blank" rel="noreferrer">
-              Instagram
+            <a href={calendlyUrl} target="_blank" rel="noreferrer">
+              Calendly
             </a>
           </li>
         </ul>

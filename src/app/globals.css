@@ -183,40 +183,43 @@ body {
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 12vh 18px 7vh;
+  padding: 14vh 18px 8vh;
   position: relative;
   z-index: 3;
 }
 
 .hero-kicker {
   margin: 0;
-  letter-spacing: 0.15em;
-  font-size: 0.7rem;
+  letter-spacing: 0.13em;
+  font-size: clamp(0.68rem, 0.85vw, 0.8rem);
   color: var(--muted);
+  max-width: 760px;
 }
 
 .hero-title {
-  margin: 20px 0 0;
-  line-height: 0.95;
-  letter-spacing: 0.04em;
-  font-size: clamp(3rem, 13.5vw, 8.6rem);
+  margin: 14px 0 0;
+  line-height: 0.92;
+  letter-spacing: 0.03em;
+  font-size: clamp(2.8rem, 9vw, 6.6rem);
   font-weight: 500;
+  text-wrap: balance;
 }
 
 .hero-sub {
-  margin: 22px auto 0;
-  max-width: 760px;
-  font-size: clamp(0.92rem, 1.5vw, 1.1rem);
-  line-height: 1.55;
+  margin: 24px auto 0;
+  max-width: 710px;
+  font-size: clamp(1rem, 1.35vw, 1.2rem);
+  line-height: 1.62;
   color: #2a2a2a;
+  text-wrap: pretty;
 }
 
 .hero-actions {
-  margin-top: 28px;
+  margin-top: 32px;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 10px;
+  gap: 12px;
   letter-spacing: 0.08em;
 }
 
@@ -224,8 +227,8 @@ body {
 .button-outline {
   display: inline-block;
   text-decoration: none;
-  padding: 10px 14px;
-  font-size: 0.7rem;
+  padding: 11px 16px;
+  font-size: 0.74rem;
   border-radius: 2px;
   border: 1px solid #000;
   transition: background 0.2s ease, color 0.2s ease;
@@ -292,6 +295,32 @@ body {
   color: #fff;
 }
 
+@media (max-width: 1440px) {
+  .hero {
+    padding-top: 12vh;
+  }
+
+  .hero-title {
+    font-size: clamp(2.5rem, 7.4vw, 5.4rem);
+    line-height: 0.93;
+  }
+
+  .hero-sub {
+    max-width: 62ch;
+  }
+}
+
+@media (max-width: 1120px) {
+  .hero-title {
+    font-size: clamp(2.25rem, 6.8vw, 4.5rem);
+    line-height: 0.94;
+  }
+
+  .hero-kicker {
+    font-size: 0.7rem;
+  }
+}
+
 @media (max-width: 860px) {
   .main-header {
     grid-template-columns: 1fr auto;
@@ -329,7 +358,16 @@ body {
 
   .hero {
     justify-content: flex-start;
-    padding-top: 28svh;
+    padding-top: 24svh;
+  }
+
+  .hero-title {
+    font-size: clamp(2.25rem, 14vw, 4.2rem);
+    line-height: 0.95;
+  }
+
+  .hero-sub {
+    max-width: 42ch;
   }
 }
 

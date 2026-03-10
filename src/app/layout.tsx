@@ -3,7 +3,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Delta Labs",
-  description: "Delta Labs designs intelligent systems and AI-native software.",
+  description:
+    "Boutique quantitative engineering and AI systems consulting for finance, automation, and decision intelligence.",
 };
 
 export default function RootLayout({
